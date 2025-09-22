@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TIP TOP ART JEWELLERY</title>
+<style>
+body {
+margin: 0;
+font-family: 'Segoe UI', sans-serif;
+background-color: #fff8f0;
+color: #333;
+}
+header {
+background-color: #d4af37;
+color: white;
+padding: 20px;
+text-align: center;
+}
+nav {
+background-color: #f5e1c0;
+padding: 10px;
+text-align: center;
+}
+nav a {
+margin: 0 15px;
+text-decoration: none;
+color: #333;
+font-weight: bold;
+}
+.hero {
+background-image: url('your-image.jpg');
+background-size: cover;
+background-position: center;
+height: 400px;
+display: flex;
+align-items: center;
+justify-content: center;
+color: white;
+font-size: 2em;
+font-weight: bold;
+text-shadow: 2px 2px 5px #000;
+}
+.about, .footer {
+padding: 40px;
+text-align: center;
+}
+.footer {
+background-color: #f5e1c0;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>TIP TOP ART JEWELLERY</h1>
+<p>Where Elegance Meets Artistry</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Shop</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+</nav>
+
+<div class="hero">
+Discover Timeless Beauty
+</div>
+
+<section class="about">
+<h2>About Us</h2>
+<p>At TIP TOP ART JEWELLERY, we craft timeless pieces that blend tradition with modern elegance. Each creation is a celebration of artistry, designed to make you feel radiant and unique.</p>
+</section>
+
+<footer class="footer">
+<p>&copy; 2025 TIP TOP ART JEWELLERY. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
